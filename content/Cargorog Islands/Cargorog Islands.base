@@ -1,0 +1,16 @@
+filters:
+  and:
+    - file.path.startsWith("Cargorog Islands")
+    - file.ext != "base"
+views:
+  - type: table
+    name: View
+  - type: leaflet-map
+    name: Map
+    image: Assets/Maps/cargorog_islands.svg
+    height: 800
+    mapName: Cargorog Islands
+    center: 2078, 927
+    minZoom: -1
+    maxZoom: 3
+    defaultZoom: -0.48
