@@ -1,8 +1,6 @@
 ---
 publish: true
-published: 2026-12-01T09:39:52.434Z
 ---
-
 Mark 9+level
 
 Did we complete a quest?
