@@ -4,9 +4,9 @@ Established as a trading outpost, Broad Reach is one of the key independent outp
 
 ```zoommap
 imageBases:
-  - path: Assets/Maps/broad reach.svg
+  - path: Wiki/Assets/Maps/broad reach.svg
     name: Broad Reach
-markers: Assets/Maps/broad reach.markers.json
+markers: Wiki/Assets/Maps/broad reach.markers.json
 markerLayers:
   - Default
 minZoom: 0.25
