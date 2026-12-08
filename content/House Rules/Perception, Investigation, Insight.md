@@ -1,7 +1,6 @@
 ---
 publish: true
-created: 2026-11-24T03:25:35.049Z
-modified: 2026-11-25T04:11:05.809Z
+published: 2026-11-25T04:11:05.809Z
 ---
 
 ### Perception

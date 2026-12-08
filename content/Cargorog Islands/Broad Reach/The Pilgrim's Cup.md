@@ -2,8 +2,7 @@
 publish: true
 title: The Pilgrim's Cup
 description: A collection of random generators for Dungeons & Dragons and other tabletop role-playing games
-created: 2026-12-01
-modified: 2026-12-03T23:46:45.286Z
+published: 2026-12-03T23:46:45.286Z
 tags:
   - clippings
 ---

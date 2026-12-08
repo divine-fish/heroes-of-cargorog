@@ -1,7 +1,6 @@
 ---
 publish: true
-created: 2026-11-24T03:25:41.803Z
-modified: 2026-12-01T09:39:52.434Z
+published: 2026-12-01T09:39:52.434Z
 ---
 
 Mark 9+level

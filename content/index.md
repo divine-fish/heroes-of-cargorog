@@ -1,5 +1,6 @@
 ---
 publish: true
-created: 2026-12-03T23:45:31.864Z
-modified: 2026-12-03T23:46:35.937Z
+published: 2026-12-08T00:20:32.771Z
 ---
+
+Welcome to the Heroes of Cargorog Wiki.
