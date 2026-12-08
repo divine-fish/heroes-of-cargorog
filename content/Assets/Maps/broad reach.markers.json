@@ -1,0 +1,76 @@
+{
+  "size": {
+    "w": 776,
+    "h": 841
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_um6o9a",
+      "x": 0.3882259273049722,
+      "y": 0.5727490957076595,
+      "layer": "default",
+      "link": "",
+      "iconKey": "Road",
+      "tooltip": "Orb Way",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_1n133x",
+      "x": 0.3431095243301389,
+      "y": 0.6008533794273685,
+      "layer": "default",
+      "link": "The Pilgrim's Cup",
+      "iconKey": "Tavern",
+      "tooltip": "",
+      "iconColor": "#ee00ff"
+    },
+    {
+      "type": "pin",
+      "id": "marker_z2e18l",
+      "x": 0.12763491552462225,
+      "y": 0.6351286205626422,
+      "layer": "default",
+      "link": "",
+      "iconKey": "Danger",
+      "tooltip": "Kobold Cave",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    }
+  ],
+  "bases": [
+    {
+      "path": "Wiki/Assets/Maps/broad reach.svg",
+      "name": "Broad Reach"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "Wiki/Assets/Maps/broad reach.svg",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "markerRevealLayerIds": [],
+    "showGrids": true
+  },
+  "textLayers": []
+}

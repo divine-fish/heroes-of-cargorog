@@ -1,0 +1,65 @@
+{
+  "size": {
+    "w": 2700,
+    "h": 2700
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_5v48c2",
+      "x": 0.3474735944583368,
+      "y": 0.22292497176402415,
+      "layer": "default",
+      "link": "Broad Reach",
+      "iconKey": "Location",
+      "tooltip": ""
+    },
+    {
+      "type": "pin",
+      "id": "marker_w30ihb",
+      "x": 0.28354742478031897,
+      "y": 0.10849528238249452,
+      "layer": "default",
+      "link": "Twilight Landing",
+      "iconKey": "Port",
+      "tooltip": ""
+    }
+  ],
+  "bases": [
+    {
+      "path": "Wiki/Assets/Maps/cargorog_islands.svg",
+      "name": "Cargorog Islands"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "Wiki/Assets/Maps/cargorog_islands.svg",
+  "measurement": {
+    "displayUnit": "custom",
+    "scales": {
+      "Assets/Maps/cargorog_islands.svg": 11.241780624514437
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "metersPerPixel": 11.241780624514437,
+    "customUnitId": "cu-shdghh"
+  },
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "markerRevealLayerIds": [],
+    "showGrids": true
+  },
+  "textLayers": [],
+  "pinSizeOverrides": {}
+}
