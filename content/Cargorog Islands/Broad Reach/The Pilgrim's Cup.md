@@ -1,18 +1,12 @@
 ---
+publish: true
 title: The Pilgrim's Cup
-source: https://donjon.bin.sh/fantasy/inn/
-author:
-published:
-created: 2026-12-01
 description: A collection of random generators for Dungeons & Dragons and other tabletop role-playing games
+published: 2026-12-03T23:46:45.286Z
 tags:
   - clippings
-marker:
-  - coordinates: 393, 304
-    mapName: Broad Reach Map
-    icon: lucide-beer
-    colour: "#e2c505"
 ---
+
 ![[The Pilgrim's Cup.atlasmap]]
 
 | Location    | On Orb Way, in a temple district of grand shrines and ceremonial processions. It stands adjacent to a library of omens and portents.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
