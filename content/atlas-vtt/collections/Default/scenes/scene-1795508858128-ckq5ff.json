@@ -1,0 +1,15 @@
+{
+  "mapPath": "atlas-vtt/collections/Default/scenes/Broad Reach.atlasmap",
+  "atlasRecord": {
+    "format": 1,
+    "type": "scene",
+    "name": "Broad Reach",
+    "collection": "Default",
+    "tags": [
+      "city"
+    ],
+    "id": "scene-1795508858128-ckq5ff",
+    "createdAt": 1795508858128,
+    "modifiedAt": 1795508858128
+  }
+}

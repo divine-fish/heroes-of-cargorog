@@ -1,0 +1,25 @@
+{
+  "id": "map-1795507774011-44mqkc",
+  "name": "cargorog islands",
+  "mapFilePath": "atlas-vtt/assets/cargorog_islands_1795507773823_56gdlw.webp",
+  "tags": [
+    "region"
+  ],
+  "collection": "Default",
+  "createdAt": 1795507774011,
+  "modifiedAt": 1795507774011,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "cargorog islands",
+    "mapFilePath": "atlas-vtt/assets/cargorog_islands_1795507773823_56gdlw.webp",
+    "collection": "Default",
+    "tags": [
+      "region"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/cargorog_islands_1795507773823_56gdlw-a2f03f6a.webp",
+    "id": "map-1795507774011-44mqkc",
+    "createdAt": 1795507774011,
+    "modifiedAt": 1795507774011
+  }
+}

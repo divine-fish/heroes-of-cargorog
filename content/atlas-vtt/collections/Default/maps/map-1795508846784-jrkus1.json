@@ -1,0 +1,25 @@
+{
+  "id": "map-1795508846784-jrkus1",
+  "name": "broad reach",
+  "mapFilePath": "atlas-vtt/assets/broad_reach_1795508846639_iuuqx8.png",
+  "tags": [
+    "city"
+  ],
+  "collection": "Default",
+  "createdAt": 1795508846784,
+  "modifiedAt": 1795508846784,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "broad reach",
+    "mapFilePath": "atlas-vtt/assets/broad_reach_1795508846639_iuuqx8.png",
+    "collection": "Default",
+    "tags": [
+      "city"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/broad_reach_1795508846639_iuuqx8-36462e54.webp",
+    "id": "map-1795508846784-jrkus1",
+    "createdAt": 1795508846784,
+    "modifiedAt": 1795508846784
+  }
+}

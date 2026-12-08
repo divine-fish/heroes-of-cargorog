@@ -1,0 +1,468 @@
+---
+fcg-generator: Cave person names
+fcg-key: CavePerson
+fcg-capitalize: words
+---
+# Cave person names
+
+Starter set for: Cave person.
+
+```pattern
+{First} {Beasts}{Body}
+```
+
+Type **@CavePerson** for a name, or **@CavePersonMeaning** for a name with what it means, like "(stone-helmet)". Both are in the generator window under Custom too.
+
+- First names are new each time, made in the style of the words under "First".
+- Family names join two roots from the meaning lists below. Change the pattern above, or the words, to make this set your own.
+
+Languages designed by Gregory-Jagermeister and generated with Vulgarlang (vulgarlang.com).
+
+## First (learn)
+- aabi
+- abig
+- ammu
+- awigoo
+- baabu
+- baaggum
+- baago
+- baaka
+- baakig
+- baanag
+- babug
+- bagik
+- bani
+- biboo
+- bibuu
+- biga
+- bigaa
+- bigun
+- bika
+- bini
+- bodom
+- bog
+- bomo
+- booggu
+- boomoon
+- bubban
+- bubbi
+- bubi
+- budo
+- buggug
+- bugok
+- bum
+- buubaa
+- buuboo
+- buudugu
+- buum
+- buumi
+- buumo
+- daaboo
+- daami
+- daba
+- dadug
+- dan
+- danug
+- digu
+- din
+- doaan
+- dobbamaag
+- dohumaa
+- domamu
+- domu
+- donibuudu
+- donona
+- donuu
+- doodoo
+- dowoom
+- duda
+- dudi
+- duga
+- dukubo
+- duma
+- duugga
+- gaamaa
+- gaduu
+- gagag
+- gagaga
+- gaggak
+- gagi
+- gagim
+- gago
+- gimmuu
+- gin
+- gobbuu
+- goggum
+- gonaam
+- googobboo
+- goomoo
+- guggi
+- gummok
+- gumom
+- gun
+- gunoo
+- guumon
+- haaggag
+- haammo
+- habi
+- habog
+- hagaa
+- hagug
+- hibu
+- higu
+- hinook
+- homma
+- hoobaag
+- hoogaabuu
+- hoogoog
+- hoogubom
+- hugoo
+- huni
+- huug
+- huun
+- igaa
+- kaabu
+- kibbu
+- kinuk
+- kobbado
+- kobbu
+- komuug
+- koobo
+- koodag
+- koogu
+- kookuu
+- koom
+- koomak
+- koonuug
+- kuggaakun
+- kukak
+- kumi
+- kumim
+- kumuu
+- kunu
+- kunuum
+- kuuko
+- kuun
+- magu
+- mamog
+- mibo
+- migaa
+- miggu
+- migok
+- mikum
+- minog
+- minuun
+- moggig
+- mokakum
+- mokom
+- momim
+- moobukaa
+- mubaa
+- mubbog
+- mubbuu
+- muggo
+- muumi
+- muun
+- naama
+- naamuu
+- naboo
+- nagono
+- nagu
+- namin
+- nammu
+- namoo
+- nanu
+- nibboon
+- nigum
+- nobo
+- noggom
+- nogin
+- noobu
+- nooga
+- nook
+- noom
+- noon
+- nugibi
+- nukaa
+- nuudu
+- nuugig
+- nuuno
+- okoo
+- oobim
+- ooboduug
+- ooboki
+- oogo
+- oomo
+- ubbu
+- udagook
+- uduum
+- uggo
+- ugo
+- ukaagimuu
+- ukun
+- uunugug
+- uuwuubuu
+- waa
+- waabu
+- waamo
+- waao
+- wako
+- wakugin
+- wauugaak
+- widog
+- widuu
+- wobbag
+- wodan
+- wogoo
+- wukak
+- wummaa
+- wuudi
+- wuudo
+- wuumuu
+
+## Land (meanings)
+- daak = mountain
+- nuuggon = hill
+- boobo = valley
+- wouuk = stone
+- wouuk = rock
+- ginuk = cliff
+- niboo = cave
+- daammaa = forest
+- huggaani = wood
+- hobuu = tree
+- baagoo = field
+- wugo = meadow
+- gudiggaag = island
+- goggum = desert
+- daabu = swamp
+- hogi = earth
+- habog = ground
+- bimmi = sand
+- bukug = dust
+- mugo = mud
+- hauuk = clay
+- omooga = iron
+- digommu = gold
+- moobbuu = silver
+- guko = copper
+- wubbi = metal
+- huukano = crystal
+- wuku = gem
+- wuku = jewel
+
+## Sky (meanings)
+- bag = river
+- moomu = lake
+- muummaa = sea
+- muummaa = ocean
+- bugaa = water
+- wuuk = rain
+- bogum = storm
+- booguu = snow
+- huog = ice
+- uaabi = frost
+- hamu = wind
+- bunaa = cloud
+- gokom = sky
+- higoo = sun
+- huunik = moon
+- gom = star
+- bubbuu = dawn
+- gobbuu = dusk
+- ug = night
+- muboo = day
+- bikak = light
+- buga = shadow
+- mabboom = thunder
+- gini = lightning
+- wadag = fog
+- bunaa = mist
+- miboom = wave
+
+## Fire (meanings)
+- kudi = fire
+- konan = flame
+- midog = ash
+- wadag = smoke
+- naggu = spark
+- ukuuin = heat
+- kubo = burn
+- nobbudi = coal
+
+## Plants (meanings)
+- gaaboom = flower
+- ogodi = rose
+- onaa = leaf
+- boomoog = root
+- doobbummim = seed
+- duudoon = thorn
+- bamuu = grass
+- gidadu = moss
+- maaka = vine
+- bami = fruit
+- nuno = apple
+- buuka = berry
+- kuuom = herb
+
+## Beasts (meanings)
+- gudonbaakig = wolf
+- aammuug = bear
+- boogok = eagle
+- bimmuum = hawk
+- numuk = owl
+- umu = snake
+- wuumok = dragon
+- namin = lion
+- dobbim = horse
+- dubbug = fox
+- guga = cat
+- baakig = dog
+- kiko = rat
+- buna = bird
+- noon = fish
+- kammog = spider
+- mibo = bee
+- dabbanu = mammoth
+
+## Body (meanings)
+- ikug = blood
+- hooda = bone
+- gooku = heart
+- wog = eye
+- baabu = hand
+- hoog = head
+- wigibu = skull
+- muuggin = tooth
+- kobuk = claw
+- wommu = horn
+- boobu = wing
+- ubboo = tail
+- haabba = skin
+- dikuggi = hair
+- duuba = voice
+
+## Virtue (meanings)
+- muggu = wise
+- baaduu = strong
+- banoo = proud
+- babim = kind
+- wuunuug = loyal
+- kok = honest
+- oogoguum = true
+- wuubbo = calm
+- gudon = wild
+- hokuun = free
+- hoogido = noble
+- kogga = gentle
+- munoo = clever
+- mudo = faith
+- doguduu = hope
+- uubboog = honor
+- nuugoo = glory
+- goguum = truth
+- daka = peace
+- naabu = love
+- kibon = fear
+- ukaadiggoo = anger
+- ukaabanoo = pride
+- goou = dream
+- boggoo = soul
+- nuuka = spirit
+- boggoo = mind
+- kum = will
+
+## War (meanings)
+- win = war
+- hagug = battle
+- godo = sword
+- odo = blade
+- buuko = spear
+- buubo = shield
+- huggum = arrow
+- bogguu = bow
+- buumuu = axe
+- bidu = hammer
+- nimmug = helmet
+- dimman = armor
+- duma = king
+- nuug = queen
+- mokadun = lord
+- bima = chief
+- uuwin = warrior
+- uuwuubuu = hunter
+- uunukak = soldier
+- boomuu = guard
+- dumug = knight
+- goomuuk = forge
+- ninu = tower
+- kiggi = wall
+- mam = gate
+- oko = castle
+- naamma = fort
+- gugga = crown
+- omuu = throne
+
+## Home (meanings)
+- kim = home
+- kim = house
+- baammuum = village
+- kiguukuu = town
+- goom = city
+- winu = road
+- bimma = path
+- woobu = bridge
+- mam = door
+- aabbaan = mother
+- adon = father
+- duuma = brother
+- dakaadaam = sister
+- dim = son
+- huni = daughter
+- bum = friend
+- doog = family
+- woon = child
+- goobum = bread
+
+## Colour (meanings)
+- boodu = red
+- naak = black
+- buuun = white
+- doobam = green
+- naak = blue
+- goommag = gray
+- oodigommu = golden
+- oobikak = bright
+- naak = dark
+- dog = old
+- ooboki = young
+- bobum = high
+- nuboo = deep
+- oohon = long
+- kaama = swift
+- guumo = fast
+- hogo = cold
+- uuin = hot
+- bumum = sharp
+- wuun = hard
+- dama = soft
+- hin = great
+- konu = small
+- nugu = ancient
+
+## Magic (meanings)
+- kiggooguu = magic
+- guuku = spell
+- kuugu = curse
+- dokugin = death
+- buunuug = life
+- daamuug = fate
+- maama = luck
+- odag = god
+- nuuka = ghost
+- goggug = witch
+- goggug = wizard
+- baguu = oath
+- koan = song
+- nok = story
+- duunubbo = name

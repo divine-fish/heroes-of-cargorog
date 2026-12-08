@@ -1,0 +1,25 @@
+{
+  "id": "map-1796086542794-6rj3ct",
+  "name": "ebonfall pits",
+  "mapFilePath": "atlas-vtt/assets/ebonfall_pits_1796086542738_6sh33m.png",
+  "tags": [
+    "dungeon"
+  ],
+  "collection": "Default",
+  "createdAt": 1796086542794,
+  "modifiedAt": 1796086542794,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "ebonfall pits",
+    "mapFilePath": "atlas-vtt/assets/ebonfall_pits_1796086542738_6sh33m.png",
+    "collection": "Default",
+    "tags": [
+      "dungeon"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ebonfall_pits_1796086542738_6sh33m-081e7519.webp",
+    "id": "map-1796086542794-6rj3ct",
+    "createdAt": 1796086542794,
+    "modifiedAt": 1796086542794
+  }
+}

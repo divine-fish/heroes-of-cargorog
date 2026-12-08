@@ -1,0 +1,467 @@
+---
+fcg-generator: Elemental Air names
+fcg-key: ElementalAir
+fcg-capitalize: words
+---
+# Elemental Air names
+
+Starter set for: Sylph.
+
+```pattern
+{First} {Sky}{Beasts}
+```
+
+Type **@ElementalAir** for a name, or **@ElementalAirMeaning** for a name with what it means, like "(stone-helmet)". Both are in the generator window under Custom too.
+
+- First names are new each time, made in the style of the words under "First".
+- Family names join two roots from the meaning lists below. Change the pattern above, or the words, to make this set your own.
+
+Languages designed by Gregory-Jagermeister and generated with Vulgarlang (vulgarlang.com).
+
+## First (learn)
+- aboor
+- ahehha
+- alpī
+- amkha
+- ansū
+- arfakhīh
+- arfoh
+- arkhu
+- arkhul
+- awwe
+- bamira
+- bash
+- bem
+- berleo
+- bes
+- birkhe
+- bolhi
+- boro
+- bozwukheh
+- bun
+- bīp
+- būb
+- būhlas
+- būr
+- ehli
+- ehwo
+- embe
+- emhiflo
+- empa
+- eprip
+- eshikhwem
+- faflūl
+- fafroh
+- fahbaor
+- fahkhokh
+- famap
+- fan
+- feblu
+- fehbap
+- felzi
+- fepfīp
+- fibmīhi
+- finre
+- fub
+- fukhkho
+- fūkh
+- hahhū
+- hakhnash
+- hakhsukh
+- halahhūm
+- hamīb
+- hasbip
+- haī
+- hebshis
+- hehnan
+- hempi
+- hera
+- hiluh
+- hofwe
+- hol
+- hop
+- hukh
+- hīwpub
+- ikhu
+- inas
+- iukh
+- khabe
+- khahekh
+- khansu
+- khanū
+- kharob
+- khehwoh
+- khifleh
+- khiflob
+- khihla
+- khilen
+- khoeb
+- khohkher
+- khohlos
+- kholmeh
+- khom
+- khop
+- khopu
+- khorah
+- khoseh
+- khukhhu
+- khul
+- khusbo
+- khīb
+- khīhi
+- khīhupfa
+- khūs
+- mahlu
+- man
+- marwus
+- menhus
+- merap
+- meshru
+- mibmu
+- mikhsu
+- mobwo
+- momipro
+- mopre
+- muhho
+- munu
+- mīh
+- mīp
+- nah
+- nezra
+- nihaz
+- nikh
+- nikhi
+- ninre
+- nip
+- nisel
+- nish
+- nizrīl
+- nokh
+- norap
+- nosh
+- num
+- nush
+- nushekh
+- nuzīel
+- nīhwuh
+- nīshu
+- nūblī
+- okhuse
+- onhomkhip
+- onraor
+- opfo
+- oshe
+- pamhaz
+- pawuz
+- paz
+- pikhhaha
+- pil
+- pim
+- poh
+- pukhnī
+- purhum
+- push
+- pīh
+- pīpih
+- pūb
+- pūp
+- sabīb
+- salhush
+- sanū
+- sashpi
+- sau
+- sein
+- sempoh
+- seu
+- sha
+- shafi
+- shamop
+- shaz
+- sheh
+- shol
+- shoshobsu
+- shospes
+- shub
+- shuhle
+- shukh
+- shum
+- shus
+- shū
+- shūllol
+- shūī
+- silpur
+- sipo
+- soh
+- sohkhoz
+- sokhkhah
+- sonse
+- sorho
+- sumis
+- sus
+- sīlkhi
+- sūm
+- uhūmha
+- ukhlem
+- ukhsiha
+- wam
+- wane
+- warhisu
+- wele
+- wih
+- wum
+- wur
+- wus
+- wīpan
+- wūhnosu
+- wūs
+- wūsh
+- wūshri
+- īkh
+- ūho
+- ūhsip
+
+## Land (meanings)
+- mikh = mountain
+- fele = hill
+- shūma = valley
+- khīwam = stone
+- ekhpah = rock
+- khokhnīs = cliff
+- inas = cave
+- shūhil = forest
+- pel = wood
+- shūh = tree
+- bokh = field
+- sekhbemkho = meadow
+- khekhūh = island
+- oho = desert
+- mūrwep = swamp
+- khosh = earth
+- fom = ground
+- sakh = sand
+- besh = dust
+- mūrwep = mud
+- khosho = clay
+- shab = iron
+- mihlas = gold
+- alil = silver
+- khin = copper
+- wafrop = metal
+- bolhi = crystal
+- hekhnekhīwam = gem
+- sombem = jewel
+
+## Sky (meanings)
+- kho = river
+- khoma = lake
+- barkho = sea
+- barkho = ocean
+- hūkhkho = water
+- poz = rain
+- fapfū = storm
+- khorpe = snow
+- hūkhkhofem = ice
+- bokhīm = frost
+- khai = wind
+- pukhnī = cloud
+- khakh = sky
+- sikhnīkhūr = sun
+- ohnoh = moon
+- meme = star
+- sefwe = dawn
+- khikhshah = dusk
+- obwī = night
+- meh = day
+- ikhhī = light
+- bab = shadow
+- suhe = thunder
+- mihiz = lightning
+- bīm = fog
+- bīm = mist
+- usi = wave
+
+## Fire (meanings)
+- shisur = fire
+- ekhkhi = flame
+- khīh = ash
+- nukhi = smoke
+- mehe = spark
+- nashrokhīb = heat
+- khun = burn
+- ukhlem = coal
+
+## Plants (meanings)
+- khambo = flower
+- wamha = rose
+- piwu = leaf
+- morkhor = root
+- kheh = seed
+- balmū = thorn
+- bīh = grass
+- sehwu = moss
+- wūl = vine
+- shiblo = fruit
+- ahe = apple
+- ber = berry
+- wih = herb
+
+## Beasts (meanings)
+- helfirse = wolf
+- arwor = bear
+- shamu = eagle
+- khakha = hawk
+- ūme = owl
+- shīshmo = snake
+- sakhbup = dragon
+- sosh = lion
+- milkhakh = horse
+- mua = fox
+- hūh = cat
+- firse = dog
+- bimoh = rat
+- mispe = bird
+- khukhshu = fish
+- khes = spider
+- nirhe = bee
+
+## Body (meanings)
+- khīzwūh = blood
+- bora = bone
+- khospokhhas = heart
+- mor = eye
+- sīun = hand
+- esh = head
+- eshbora = skull
+- fozwun = tooth
+- khūfwiz = claw
+- mispuh = horn
+- borkheb = wing
+- mūkh = tail
+- wanil = skin
+- hol = hair
+- khih = voice
+
+## Virtue (meanings)
+- pūs = wise
+- hep = strong
+- hekhkhah = proud
+- uh = kind
+- sassam = loyal
+- mīs = honest
+- fūpor = true
+- mura = calm
+- hel = wild
+- purhipī = free
+- pifhip = noble
+- hekhpu = gentle
+- pob = clever
+- pakhī = faith
+- ban = hope
+- khep = honor
+- īhwa = glory
+- fūp = truth
+- nīh = peace
+- suh = love
+- khehnokh = fear
+- ūnīb = anger
+- hekhkhahīb = pride
+- beh = dream
+- moh = soul
+- hosekhī = spirit
+- khakh = mind
+- shus = will
+
+## War (meanings)
+- fob = war
+- wekhshe = battle
+- heh = sword
+- sabo = blade
+- shawzakh = spear
+- siz = shield
+- piz = arrow
+- fehhash = bow
+- mīr = axe
+- khakh = hammer
+- pūh = helmet
+- bob = armor
+- khub = king
+- hab = queen
+- khusbo = lord
+- wam = chief
+- fobap = warrior
+- hūpap = hunter
+- fukhkho = soldier
+- khar = guard
+- khīz = knight
+- sipo = forge
+- khape = tower
+- khuz = wall
+- wun = gate
+- pipfi = castle
+- ūkh = fort
+- irlū = crown
+- khuh = throne
+
+## Home (meanings)
+- ekh = home
+- ekh = house
+- al = village
+- khūkhpa = town
+- pash = city
+- sas = road
+- bikh = path
+- ūrkham = bridge
+- pas = door
+- mīh = mother
+- hish = father
+- khikhwa = brother
+- shūb = sister
+- khazwekh = son
+- uh = daughter
+- fahba = friend
+- mushma = family
+- khu = child
+- hūl = bread
+
+## Colour (meanings)
+- nub = red
+- mar = black
+- khom = white
+- khefe = green
+- ūkhhū = blue
+- ersū = gray
+- mihlasor = golden
+- khūs = bright
+- mol = dark
+- beh = old
+- sab = young
+- khī = high
+- beshriha = deep
+- khepakh = long
+- fehbe = swift
+- hūp = fast
+- posh = cold
+- awshū = hot
+- mipom = sharp
+- as = hard
+- pakh = soft
+- fahep = great
+- su = small
+- nuh = ancient
+
+## Magic (meanings)
+- khīs = magic
+- khimha = spell
+- fola = curse
+- shesheh = death
+- mawzo = life
+- funso = fate
+- hakhīb = luck
+- būl = god
+- hosekhī = ghost
+- hufī = witch
+- wīkh = wizard
+- fekhhūrpe = oath
+- ib = song
+- narkhe = story
+- hi = name

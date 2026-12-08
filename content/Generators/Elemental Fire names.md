@@ -1,0 +1,467 @@
+---
+fcg-generator: Elemental Fire names
+fcg-key: ElementalFire
+fcg-capitalize: words
+---
+# Elemental Fire names
+
+Starter set for: Ifrit.
+
+```pattern
+{First} {Fire}{War}
+```
+
+Type **@ElementalFire** for a name, or **@ElementalFireMeaning** for a name with what it means, like "(stone-helmet)". Both are in the generator window under Custom too.
+
+- First names are new each time, made in the style of the words under "First".
+- Family names join two roots from the meaning lists below. Change the pattern above, or the words, to make this set your own.
+
+Languages designed by Gregory-Jagermeister and generated with Vulgarlang (vulgarlang.com).
+
+## First (learn)
+- akhw
+- almol
+- amtel
+- anp
+- aprep
+- arfakit
+- arfot
+- ark
+- arkuk
+- ashur
+- asok
+- atsus
+- awzukm
+- enw
+- epkat
+- eprip
+- etkhaim
+- etn
+- fakm
+- fam
+- fampuz
+- fanewp
+- fepl
+- fewz
+- fikh
+- fikw
+- fim
+- fimp
+- fip
+- foat
+- fokhkar
+- fomput
+- fozet
+- fum
+- fush
+- han
+- has
+- hatk
+- hekh
+- her
+- hez
+- his
+- holmam
+- huf
+- hun
+- hur
+- hutap
+- ipshel
+- irkep
+- itut
+- iwwush
+- kakel
+- kakhk
+- kamhis
+- kamhup
+- kant
+- kapip
+- kash
+- kashrum
+- kazelip
+- kek
+- kekekh
+- kekh
+- kem
+- kharop
+- khel
+- khep
+- khetl
+- khetn
+- khikshat
+- khim
+- khos
+- khot
+- khukh
+- khunap
+- khutt
+- kilmep
+- kipfoftis
+- kipisput
+- kiror
+- kitlam
+- koes
+- kohlol
+- komk
+- kops
+- korup
+- kos
+- kotlos
+- kuk
+- kup
+- kurw
+- kuz
+- mahmarlis
+- manip
+- matl
+- mepf
+- merw
+- meshot
+- mie
+- mikhset
+- milm
+- mipf
+- mishut
+- mitw
+- mitweshet
+- mompat
+- mop
+- mopm
+- mot
+- motekh
+- motnut
+- motwap
+- muhmat
+- mur
+- murp
+- murpaim
+- nak
+- nakw
+- nanw
+- napfar
+- nashrokh
+- nefr
+- nen
+- nestet
+- nikht
+- nokhw
+- nult
+- oftatkhut
+- ofuip
+- okhwokh
+- pahl
+- patw
+- paz
+- peht
+- pel
+- pemh
+- pentot
+- per
+- pil
+- pipitor
+- pokhim
+- pozwuk
+- pupm
+- sakk
+- san
+- saz
+- settaset
+- shakhk
+- shal
+- shamop
+- shampit
+- shaum
+- shekap
+- sheshet
+- shestat
+- shish
+- shos
+- shuk
+- shul
+- shushiip
+- shutet
+- siknikhur
+- siun
+- soa
+- sol
+- sotkhoz
+- sozek
+- sunt
+- sut
+- takt
+- tamip
+- tanh
+- tapet
+- tar
+- tath
+- tatsaor
+- tekhk
+- tekn
+- tikp
+- tip
+- tom
+- tor
+- tupw
+- tutus
+- ulz
+- upet
+- utsip
+- wakn
+- wal
+- watlat
+- wepkap
+- wez
+- wifas
+- wimw
+- win
+- wokrut
+- wol
+- wos
+- wul
+- wurw
+
+## Land (meanings)
+- mik = mountain
+- fel = hill
+- shum = valley
+- kiwam = stone
+- ekpat = rock
+- koknis = cliff
+- inas = cave
+- shutil = forest
+- pel = wood
+- shut = tree
+- pok = field
+- sekpemk = meadow
+- kekut = island
+- ot = desert
+- murwep = swamp
+- khosh = earth
+- fom = ground
+- sak = sand
+- pesh = dust
+- murwep = mud
+- kosh = clay
+- shap = iron
+- mitlas = gold
+- alil = silver
+- kin = copper
+- wafrop = metal
+- polt = crystal
+- teknkiwam = gem
+- sompem = jewel
+
+## Sky (meanings)
+- k = river
+- khom = lake
+- park = sea
+- park = ocean
+- hukhk = water
+- poz = rain
+- fapf = storm
+- korp = snow
+- hukhkfem = ice
+- pokhim = frost
+- kai = wind
+- pukn = cloud
+- khakh = sky
+- siknikhur = sun
+- otnot = moon
+- mem = star
+- sefw = dawn
+- khikshat = dusk
+- opw = night
+- met = day
+- ikt = light
+- pap = shadow
+- sut = thunder
+- mihiz = lightning
+- pim = fog
+- pim = mist
+- us = wave
+
+## Fire (meanings)
+- shisur = fire
+- ekhk = flame
+- kit = ash
+- nukh = smoke
+- met = spark
+- nashrokhip = heat
+- khun = burn
+- ukhlem = coal
+
+## Plants (meanings)
+- kamp = flower
+- wamh = rose
+- piw = leaf
+- morkor = root
+- ket = seed
+- palm = thorn
+- pit = grass
+- setw = moss
+- wul = vine
+- shipl = fruit
+- ah = apple
+- per = berry
+- wit = herb
+
+## Beasts (meanings)
+- telfirs = wolf
+- arwor = bear
+- sham = eagle
+- kakh = hawk
+- um = owl
+- shishm = snake
+- sakpup = dragon
+- sosh = lion
+- milkak = horse
+- mua = fox
+- tut = cat
+- firs = dog
+- mortel = rat
+- misp = bird
+- kuksh = fish
+- kes = spider
+- nirt = bee
+
+## Body (meanings)
+- kizwut = blood
+- por = bone
+- khospokhtas = heart
+- mor = eye
+- siun = hand
+- esh = head
+- eshpor = skull
+- fozwun = tooth
+- kufwiz = claw
+- misput = horn
+- porkep = wing
+- mukh = tail
+- wanil = skin
+- shullol = hair
+- kit = voice
+
+## Virtue (meanings)
+- pus = wise
+- hep = strong
+- hekkat = proud
+- ut = kind
+- sassam = loyal
+- mis = honest
+- fupor = true
+- mur = calm
+- tel = wild
+- purtip = free
+- piftip = noble
+- hekp = gentle
+- pop = clever
+- pak = faith
+- pan = hope
+- khep = honor
+- itw = glory
+- fup = truth
+- nit = peace
+- sut = love
+- khetnok = fear
+- unip = anger
+- hekkatip = pride
+- pet = dream
+- mot = soul
+- hosek = spirit
+- kak = mind
+- shus = will
+
+## War (meanings)
+- fop = war
+- weksh = battle
+- tet = sword
+- sap = blade
+- shawzak = spear
+- siz = shield
+- piz = arrow
+- fehtash = bow
+- mir = axe
+- khak = hammer
+- put = helmet
+- pop = armor
+- kup = king
+- tap = queen
+- kusp = lord
+- wam = chief
+- fopap = warrior
+- tupap = hunter
+- fukk = soldier
+- kar = guard
+- kiz = knight
+- sip = forge
+- khap = tower
+- khuz = wall
+- wun = gate
+- pipf = castle
+- ukh = fort
+- irl = crown
+- kut = throne
+
+## Home (meanings)
+- ekh = home
+- ekh = house
+- al = village
+- khukp = town
+- pash = city
+- sas = road
+- pik = path
+- urkam = bridge
+- pas = door
+- mit = mother
+- hish = father
+- kikw = brother
+- shup = sister
+- kazwekh = son
+- ut = daughter
+- fatp = friend
+- mushm = family
+- k = child
+- hul = bread
+
+## Colour (meanings)
+- nup = red
+- mar = black
+- kom = white
+- kef = green
+- ukt = blue
+- ers = gray
+- mitlasor = golden
+- khus = bright
+- mol = dark
+- pet = old
+- sap = young
+- kh = high
+- peshrit = deep
+- kepakh = long
+- fetp = swift
+- hup = fast
+- posh = cold
+- awsh = hot
+- mipom = sharp
+- as = hard
+- pakh = soft
+- fatep = great
+- s = small
+- nut = ancient
+
+## Magic (meanings)
+- kis = magic
+- kimh = spell
+- fol = curse
+- sheshet = death
+- mawz = life
+- funs = fate
+- takip = luck
+- pul = god
+- hosek = ghost
+- huf = witch
+- wikh = wizard
+- fekturp = oath
+- ip = song
+- nark = story
+- h = name

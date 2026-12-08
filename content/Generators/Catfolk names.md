@@ -1,0 +1,467 @@
+---
+fcg-generator: Catfolk names
+fcg-key: Catfolk
+fcg-capitalize: words
+---
+# Catfolk names
+
+Starter set for: Catfolk.
+
+```pattern
+{First} {Colour}{Body|Beasts}
+```
+
+Type **@Catfolk** for a name, or **@CatfolkMeaning** for a name with what it means, like "(stone-helmet)". Both are in the generator window under Custom too.
+
+- First names are new each time, made in the style of the words under "First".
+- Family names join two roots from the meaning lists below. Change the pattern above, or the words, to make this set your own.
+
+Languages designed by Gregory-Jagermeister and generated with Vulgarlang (vulgarlang.com).
+
+## First (learn)
+- aane
+- aanyen
+- aasinan
+- akatu
+- araa
+- arrer
+- emaa
+- enun
+- erraa
+- haau
+- haminaar
+- hasun
+- herro
+- herru
+- himraa
+- hitu
+- hono
+- hori
+- horre
+- hosi
+- hun
+- hunaa
+- huro
+- husin
+- imemaa
+- imo
+- imun
+- itana
+- kamrorar
+- kanrur
+- kanye
+- karen
+- karu
+- katorin
+- keki
+- kerre
+- kima
+- kirenar
+- kirre
+- kori
+- korrun
+- koru
+- kota
+- kunrani
+- kurrir
+- kusiri
+- maae
+- maakarru
+- maaku
+- mai
+- mamran
+- manun
+- manyaan
+- mara
+- masar
+- meke
+- memu
+- menra
+- merer
+- merra
+- miraar
+- mitaan
+- moko
+- moku
+- mon
+- monrin
+- mosiki
+- moso
+- muka
+- mumirri
+- munran
+- naamar
+- naaromu
+- nakirur
+- nanro
+- nanu
+- naron
+- narrun
+- nemran
+- nenyaa
+- ninrun
+- ninyein
+- niri
+- nisin
+- noanan
+- nomru
+- non
+- nono
+- noune
+- numu
+- numun
+- nunan
+- nyaamrin
+- nyamaa
+- nyekaan
+- nyema
+- nyer
+- nyera
+- nyerre
+- nyerur
+- nyiman
+- nyime
+- nyinin
+- nyonye
+- nyosu
+- nyotaa
+- okimi
+- oko
+- oma
+- onrare
+- ramrou
+- rana
+- rano
+- ranru
+- ranuri
+- ranyi
+- rika
+- risu
+- rorra
+- rorur
+- rotaron
+- rukanaan
+- rumre
+- runo
+- rur
+- rurrin
+- rurron
+- saaka
+- saamru
+- saar
+- sasaa
+- sekaaa
+- sekar
+- sekur
+- semator
+- semu
+- senre
+- seteor
+- shaati
+- shamaa
+- shamran
+- shanu
+- shasemi
+- sheke
+- sheru
+- shinyur
+- shirin
+- sonruar
+- sonyo
+- sorar
+- soraran
+- suni
+- taanyu
+- taarer
+- taasa
+- taton
+- tenro
+- tenun
+- teran
+- tesi
+- tonon
+- tonre
+- tonu
+- tosaa
+- unaa
+- unre
+- urer
+- urrara
+- wami
+- wamro
+- wamru
+- wanur
+- waraa
+- wata
+- wein
+- weraar
+- wir
+- wirro
+- womo
+- womro
+- wor
+- yaana
+- yaarre
+- yaasan
+- yama
+- yan
+- yare
+- yarru
+- yetun
+- yinrar
+- yinyu
+- yome
+- yon
+- yuaar
+- yukun
+- yumraan
+- yunru
+- yunyaaka
+- yuro
+- yurran
+
+## Land (meanings)
+- yorir = mountain
+- neker = hill
+- wikor = valley
+- shanun = stone
+- rure = rock
+- notan = cliff
+- unyo = cave
+- enite = forest
+- sharaa = wood
+- shoken = tree
+- sharrir = field
+- tumir = meadow
+- nunu = island
+- konason = desert
+- ona = swamp
+- sunran = earth
+- nurra = ground
+- erraso = sand
+- shikaan = dust
+- isatar = mud
+- shama = clay
+- nimrer = iron
+- ini = gold
+- moke = silver
+- kanyo = copper
+- nimrun = metal
+- nimaar = crystal
+- shanunkaki = gem
+- nyuna = jewel
+
+## Sky (meanings)
+- araa = river
+- nunya = lake
+- himra = sea
+- nunyanyukoku = ocean
+- shan = water
+- shan = rain
+- sonyo = storm
+- nyanyi = snow
+- kokemor = ice
+- narear = frost
+- inaa = wind
+- aarre = cloud
+- onaa = sky
+- shunyo = sun
+- kaamu = moon
+- wona = star
+- kimrimrar = dawn
+- minyin = dusk
+- shuko = night
+- er = day
+- wen = light
+- omre = shadow
+- onyaa = thunder
+- nosir = lightning
+- winyirri = fog
+- aarre = mist
+- tisu = wave
+
+## Fire (meanings)
+- nane = fire
+- ikaa = flame
+- keki = ash
+- hata = smoke
+- reka = spark
+- sasuin = heat
+- mosir = burn
+- yori = coal
+
+## Plants (meanings)
+- sanra = flower
+- herru = rose
+- yataa = leaf
+- wasu = root
+- hika = seed
+- nonro = thorn
+- nyukiko = grass
+- manyaan = moss
+- tinyenan = vine
+- kunye = fruit
+- warun = apple
+- sheto = berry
+- rira = herb
+
+## Beasts (meanings)
+- kasitohuro = wolf
+- nuromi = bear
+- yonu = eagle
+- taasa = hawk
+- nyeka = owl
+- tame = snake
+- nomraa = dragon
+- shurar = lion
+- noran = horse
+- orun = fox
+- honyo = cat
+- kasito = dog
+- yunyo = rat
+- miko = bird
+- keru = fish
+- kitaa = spider
+- asamar = bee
+
+## Body (meanings)
+- kamre = blood
+- huror = bone
+- kaan = heart
+- haku = eye
+- raataa = hand
+- nyereri = head
+- naarrer = skull
+- sisan = tooth
+- ato = claw
+- manrer = horn
+- wara = wing
+- ikaan = tail
+- yasu = skin
+- enro = hair
+- sekur = voice
+
+## Virtue (meanings)
+- make = wise
+- henaran = strong
+- ninye = proud
+- kin = kind
+- arer = loyal
+- yuson = honest
+- yaan = true
+- shotur = calm
+- yuki = wild
+- remro = free
+- sanin = noble
+- sheso = gentle
+- woke = clever
+- tomra = faith
+- hura = hope
+- yaaka = honor
+- yaaka = glory
+- yaanin = truth
+- nyonra = peace
+- kaanya = love
+- sataa = fear
+- nurain = anger
+- ninyein = pride
+- yunran = dream
+- wisaa = soul
+- kura = spirit
+- yinrar = mind
+- kosama = will
+
+## War (meanings)
+- yaaronar = war
+- mene = battle
+- kiraa = sword
+- nimaa = blade
+- suse = spear
+- naro = shield
+- nomrar = arrow
+- ninrome = bow
+- nyarurrar = axe
+- somra = hammer
+- iru = helmet
+- nenir = armor
+- sho = king
+- nyamraamo = queen
+- kite = lord
+- shanin = chief
+- yaaronaran = warrior
+- huron = hunter
+- rurron = soldier
+- munaan = guard
+- makano = knight
+- shomru = forge
+- shonyaan = tower
+- runyi = wall
+- rer = gate
+- tumi = castle
+- tumi = fort
+- misa = crown
+- timronsho = throne
+
+## Home (meanings)
+- aase = home
+- memi = house
+- tirror = village
+- yaron = town
+- hanru = city
+- shamo = road
+- runin = path
+- nosan = bridge
+- shaako = door
+- nyukoku = mother
+- shamaa = father
+- hemraar = brother
+- aanye = sister
+- nenrir = son
+- rukaa = daughter
+- nyirre = friend
+- waar = family
+- sher = child
+- kuren = bread
+
+## Colour (meanings)
+- masin = red
+- wunrir = black
+- masin = white
+- tenumro = green
+- wunrir = blue
+- enyu = gray
+- inin = golden
+- wiranan = bright
+- koko = dark
+- wumro = old
+- tamran = young
+- rininan = high
+- nono = deep
+- kaanaa = long
+- aakunyu = swift
+- tomre = fast
+- eu = cold
+- sasu = hot
+- sirri = sharp
+- nakaa = hard
+- naasi = soft
+- han = great
+- waan = small
+- niri = ancient
+
+## Magic (meanings)
+- toman = magic
+- numo = spell
+- ani = curse
+- kituraar = death
+- to = life
+- emon = fate
+- natanin = luck
+- enron = god
+- aanyon = ghost
+- wasaa = witch
+- maken = wizard
+- nyasan = oath
+- yina = song
+- shaari = story
+- kir = name

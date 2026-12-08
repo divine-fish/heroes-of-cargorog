@@ -1,0 +1,467 @@
+---
+fcg-generator: Kohrog names
+fcg-key: Kohrog
+fcg-capitalize: words
+---
+# Kohrog names
+
+Starter set for: Orc, Ogre, Goblin, Hobgoblin.
+
+```pattern
+{First} {Body}{Beasts|War}
+```
+
+Type **@Kohrog** for a name, or **@KohrogMeaning** for a name with what it means, like "(stone-helmet)". Both are in the generator window under Custom too.
+
+- First names are new each time, made in the style of the words under "First".
+- Family names join two roots from the meaning lists below. Change the pattern above, or the words, to make this set your own.
+
+Languages designed by Gregory-Jagermeister and generated with Vulgarlang (vulgarlang.com).
+
+## First (learn)
+- aki
+- aku
+- argug
+- arkak
+- azgi
+- bak
+- bakar
+- bang
+- banugz
+- batig
+- bikh
+- binog
+- bizgu
+- bogu
+- bogz
+- boung
+- bozgat
+- buch
+- buorku
+- bur
+- buskag
+- chaghi
+- charit
+- chatukh
+- chau
+- chazig
+- chibo
+- chikoru
+- cho
+- choks
+- chozgu
+- chozi
+- chugi
+- chukh
+- chur
+- chuzaghik
+- daggat
+- dagogz
+- dak
+- dir
+- dogoks
+- dogzi
+- dosnat
+- dotorko
+- dozagzo
+- dukarak
+- dukhu
+- duri
+- gagz
+- gakhong
+- garakh
+- gatok
+- gazgirg
+- ghaba
+- ghabikku
+- ghanoks
+- ghasnut
+- ghisku
+- ghizzang
+- ghokaz
+- ghokh
+- ghorga
+- ghuch
+- ghutu
+- gibot
+- gogokh
+- gork
+- gosna
+- gozig
+- graguz
+- grakakh
+- grangung
+- grargu
+- groghat
+- grongo
+- grork
+- grorok
+- grot
+- grozgakh
+- grucha
+- grukh
+- grumuri
+- grurki
+- gutung
+- igak
+- igrut
+- igu
+- ikhimuz
+- ikrakkor
+- irg
+- irko
+- izak
+- kabarg
+- kabi
+- kaggi
+- kagzuzzo
+- kakar
+- kar
+- kaskok
+- kazga
+- khakh
+- kharkaks
+- khirgo
+- kho
+- khochighu
+- khokhu
+- kiaz
+- kikku
+- kir
+- kirga
+- kit
+- kogga
+- kok
+- koks
+- koskik
+- kragi
+- kragrorg
+- krai
+- krakho
+- krasnunuk
+- krazasnog
+- kribag
+- krigz
+- krobigga
+- kroghigot
+- krokhikha
+- krokit
+- krokrirgi
+- krozita
+- kruch
+- krukaks
+- makha
+- mang
+- mar
+- mina
+- moga
+- mok
+- mokh
+- mucha
+- mucho
+- murot
+- natiki
+- nogog
+- nuirg
+- ogz
+- ogzorg
+- okkikuk
+- okuku
+- orkacha
+- oroz
+- orozga
+- ozzakh
+- ragho
+- rogut
+- rokraz
+- romur
+- rotig
+- rozokh
+- rugzu
+- skabang
+- skaghung
+- sking
+- skoz
+- skozzach
+- skugz
+- skukh
+- skukho
+- snaga
+- snazu
+- snigz
+- sning
+- snit
+- snoki
+- snokog
+- snuks
+- ukach
+- uruk
+- uzuska
+- uzza
+- zabirk
+- zanu
+- zargu
+- zig
+- zigzark
+- zikhor
+- zikuzza
+- zirko
+- zit
+- ziz
+- zoch
+- zogz
+- zonga
+- zugakhagz
+- zughat
+- zughoch
+- zugzug
+- zuk
+- zukhi
+- zurgu
+- zuz
+
+## Land (meanings)
+- chuk = mountain
+- khokhi = hill
+- skaz = valley
+- dakh = stone
+- dakh = rock
+- grazgichu = cliff
+- skaruz = cave
+- ghoroks = forest
+- kicho = wood
+- bagz = tree
+- ghukho = field
+- ghat = meadow
+- giks = island
+- nirk = desert
+- kurkuma = swamp
+- graks = earth
+- grokhu = ground
+- skit = sand
+- kungo = dust
+- umu = mud
+- umu = clay
+- zikh = iron
+- iba = gold
+- agz = silver
+- ragark = copper
+- mor = metal
+- uroz = crystal
+- dakh = gem
+- mugi = jewel
+
+## Sky (meanings)
+- gru = river
+- rogut = lake
+- zazgirg = sea
+- zazgirg = ocean
+- grot = water
+- koch = rain
+- skacha = storm
+- ghongo = snow
+- dura = ice
+- roko = frost
+- khachirk = wind
+- kamo = cloud
+- ghang = sky
+- dokork = sun
+- skatich = moon
+- gumarukh = star
+- gato = dawn
+- bokhit = dusk
+- skoz = night
+- nuch = day
+- chug = light
+- gruza = shadow
+- snaka = thunder
+- zirk = lightning
+- mung = fog
+- kamo = mist
+- khang = wave
+
+## Fire (meanings)
+- buto = fire
+- morkora = flame
+- chang = ash
+- rogz = smoke
+- kungi = spark
+- kroghokh = heat
+- nasnukh = burn
+- nukh = coal
+
+## Plants (meanings)
+- kuti = flower
+- dogikhi = rose
+- khiggo = leaf
+- kakha = root
+- gobo = seed
+- oggonu = thorn
+- dugz = grass
+- krikha = moss
+- ghit = vine
+- uz = fruit
+- snug = apple
+- gou = berry
+- ramor = herb
+
+## Beasts (meanings)
+- snoghikh = wolf
+- khobak = bear
+- ghikka = eagle
+- khaskochaz = hawk
+- dazong = owl
+- kuska = snake
+- kruza = dragon
+- snumu = lion
+- aghag = horse
+- chamangkhirgo = fox
+- rugogz = cat
+- khirgo = dog
+- ghamor = rat
+- graghu = bird
+- mit = fish
+- matar = spider
+- masnok = bee
+
+## Body (meanings)
+- gokh = blood
+- akarg = bone
+- khuz = heart
+- zizza = eye
+- skorigz = hand
+- ochakh = head
+- gorgat = skull
+- chizzur = tooth
+- grag = claw
+- gumibut = horn
+- krork = wing
+- chur = tail
+- birk = skin
+- snorg = hair
+- oks = voice
+
+## Virtue (meanings)
+- ghuzzak = wise
+- ami = strong
+- chukrokokh = proud
+- zot = kind
+- kigzi = loyal
+- khikhugzuz = honest
+- rak = true
+- snoki = calm
+- chubikh = wild
+- orkacha = free
+- anuo = noble
+- duskirk = gentle
+- khagari = clever
+- gokukho = faith
+- krurgok = hope
+- snagz = honor
+- akhak = glory
+- krorak = truth
+- ragz = peace
+- ma = love
+- grang = fear
+- krochogz = anger
+- krokokh = pride
+- zuzar = dream
+- kargut = soul
+- kargut = spirit
+- grak = mind
+- khukhugho = will
+
+## War (meanings)
+- snu = war
+- grunu = battle
+- araks = sword
+- ozzakh = blade
+- kakka = spear
+- izgikh = shield
+- gaggasna = arrow
+- gibot = bow
+- boung = axe
+- gugo = hammer
+- krazong = helmet
+- kaik = armor
+- diggag = king
+- ghoghu = queen
+- ghing = lord
+- zaukh = chief
+- grosnu = warrior
+- grogroror = hunter
+- sningag = soldier
+- gisno = guard
+- snaku = knight
+- ming = forge
+- bita = tower
+- dutukh = wall
+- zugzug = gate
+- krosnu = castle
+- gokiks = fort
+- akhakgugz = crown
+- ogu = throne
+
+## Home (meanings)
+- skigho = home
+- nunat = house
+- koskik = village
+- grigi = town
+- kugiokh = city
+- gruga = road
+- chung = path
+- grakakh = bridge
+- ghatagz = door
+- mog = mother
+- kruki = father
+- chigi = brother
+- grocho = sister
+- chaka = son
+- nat = daughter
+- zar = friend
+- grozag = family
+- gruz = child
+- nuto = bread
+
+## Colour (meanings)
+- chamang = red
+- kurg = black
+- kig = white
+- aki = green
+- rag = blue
+- koghiz = gray
+- chiba = golden
+- chugratikh = bright
+- snir = dark
+- ugz = old
+- ir = young
+- chubing = high
+- igzo = deep
+- ghu = long
+- kakar = swift
+- zugga = fast
+- nik = cold
+- ghokh = hot
+- gagz = sharp
+- kur = hard
+- duskirk = soft
+- gok = great
+- skingang = small
+- ghoghoch = ancient
+
+## Magic (meanings)
+- rogu = magic
+- kirg = spell
+- ghakko = curse
+- zikuzza = death
+- gugganarg = life
+- datar = fate
+- krogoga = luck
+- gik = god
+- kragzuks = ghost
+- bitasna = witch
+- guna = wizard
+- gatoks = oath
+- zaza = song
+- roks = story
+- diru = name

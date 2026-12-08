@@ -1,0 +1,25 @@
+{
+  "id": "map-1796086811788-5u8cum",
+  "name": "desert mansion b",
+  "mapFilePath": "atlas-vtt/assets/desert_mansion_b_1796086811743_0y9xq8.png",
+  "tags": [
+    "building"
+  ],
+  "collection": "Default",
+  "createdAt": 1796086811788,
+  "modifiedAt": 1796086811788,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "desert mansion b",
+    "mapFilePath": "atlas-vtt/assets/desert_mansion_b_1796086811743_0y9xq8.png",
+    "collection": "Default",
+    "tags": [
+      "building"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/desert_mansion_b_1796086811743_0y9xq8-2e0df935.webp",
+    "id": "map-1796086811788-5u8cum",
+    "createdAt": 1796086811788,
+    "modifiedAt": 1796086811788
+  }
+}

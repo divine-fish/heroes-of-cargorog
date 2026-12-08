@@ -1,0 +1,15 @@
+{
+  "mapPath": "atlas-vtt/collections/Default/scenes/Tunnels under the Pilgrim's Cup.atlasmap",
+  "atlasRecord": {
+    "format": 1,
+    "type": "scene",
+    "name": "Tunnels under the Pilgrim's Cup",
+    "collection": "Default",
+    "tags": [
+      "dungeon"
+    ],
+    "id": "scene-1796086560593-slyv3c",
+    "createdAt": 1796086560593,
+    "modifiedAt": 1796086560593
+  }
+}

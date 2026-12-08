@@ -1,0 +1,467 @@
+---
+fcg-generator: Small folk names
+fcg-key: SmallFolk
+fcg-capitalize: words
+---
+# Small folk names
+
+Starter set for: Halfling, Gnome.
+
+```pattern
+{First} {Plants|Land}{Home}
+```
+
+Type **@SmallFolk** for a name, or **@SmallFolkMeaning** for a name with what it means, like "(stone-helmet)". Both are in the generator window under Custom too.
+
+- First names are new each time, made in the style of the words under "First".
+- Family names join two roots from the meaning lists below. Change the pattern above, or the words, to make this set your own.
+
+Languages designed by Gregory-Jagermeister and generated with Vulgarlang (vulgarlang.com).
+
+## First (learn)
+- alwe
+- ambo
+- aro
+- ava
+- balok
+- bamalo
+- bamel
+- baporbek
+- barok
+- batal
+- beda
+- bedy
+- bela
+- belbik
+- belbo
+- berundo
+- bify
+- bildo
+- binda
+- birar
+- birwa
+- bomathik
+- bondol
+- bothy
+- bovuk
+- budado
+- bufanutha
+- buldo
+- bulun
+- burak
+- buruk
+- dabiden
+- daldin
+- dek
+- devan
+- ditho
+- doda
+- dolwa
+- dondel
+- dovy
+- dumbe
+- efy
+- elevor
+- elon
+- ema
+- embomo
+- enek
+- enen
+- era
+- eranwo
+- erbok
+- faderbir
+- faetok
+- fan
+- fanda
+- febo
+- ferbak
+- feva
+- filba
+- fin
+- fiter
+- fobok
+- fol
+- fola
+- fomolda
+- foro
+- fulde
+- fuldo
+- funo
+- furak
+- harwo
+- hedo
+- heto
+- hindo
+- holinar
+- horbol
+- horwur
+- hotever
+- hubuthy
+- humul
+- hune
+- iber
+- ildy
+- ilor
+- ilwy
+- ily
+- inelo
+- iwel
+- lafufa
+- lambe
+- laor
+- lar
+- larwon
+- lato
+- lerin
+- limbo
+- litho
+- liven
+- lomo
+- lonwun
+- lor
+- lothor
+- luva
+- luvidir
+- malba
+- maldone
+- mate
+- mavy
+- mawun
+- medo
+- melbol
+- meme
+- menwak
+- mibima
+- mibimbe
+- mil
+- milo
+- mirben
+- mirulo
+- mithudak
+- molby
+- moldafa
+- mulder
+- mun
+- namon
+- nan
+- nathe
+- neron
+- nidak
+- nil
+- node
+- nolbo
+- nothul
+- oder
+- olba
+- olde
+- olor
+- oma
+- omur
+- ondel
+- orbak
+- ove
+- pade
+- pedawa
+- pembor
+- petonwy
+- pimer
+- pody
+- polbok
+- poldabil
+- pon
+- pondy
+- pothe
+- pula
+- purbena
+- purwo
+- puthun
+- ravira
+- refe
+- ror
+- rorwy
+- rowo
+- ruduthak
+- talin
+- tamak
+- tany
+- tenwo
+- tethy
+- thalbe
+- thethon
+- thimbon
+- thir
+- thito
+- tholboo
+- thun
+- thuten
+- tilbek
+- tilde
+- tilwo
+- tol
+- torok
+- torwer
+- tulonwe
+- tuno
+- uada
+- ulil
+- uma
+- uter
+- uvy
+- wafedy
+- walil
+- wede
+- wemo
+- wimbol
+- woe
+- wol
+- woldon
+- wolir
+- womerbok
+- wuldufo
+
+## Land (meanings)
+- ofo = mountain
+- dorba = hill
+- huldefe = valley
+- wemo = stone
+- boldole = rock
+- mavy = cliff
+- betuk = cave
+- rolwone = forest
+- unalan = wood
+- bimboto = tree
+- nen = field
+- narak = meadow
+- elak = island
+- efal = desert
+- ino = swamp
+- leby = earth
+- bedon = ground
+- panwo = sand
+- mor = dust
+- ilbo = mud
+- lulo = clay
+- borwo = iron
+- hado = gold
+- thalby = silver
+- iraldo = copper
+- bonwol = metal
+- tholdo = crystal
+- erar = gem
+- erar = jewel
+
+## Sky (meanings)
+- thildo = river
+- befo = lake
+- anwa = sea
+- anwa = ocean
+- fevotun = water
+- mo = rain
+- ralo = storm
+- buthomo = snow
+- harak = ice
+- pefolin = frost
+- afolar = wind
+- alde = cloud
+- thol = sky
+- fol = sun
+- omek = moon
+- navalbok = star
+- bafo = dawn
+- folel = dusk
+- tan = night
+- to = day
+- bolir = light
+- lunwun = shadow
+- rufon = thunder
+- obun = lightning
+- murby = fog
+- mata = mist
+- bawendo = wave
+
+## Fire (meanings)
+- lily = fire
+- bify = flame
+- fudon = ash
+- murby = smoke
+- ifo = spark
+- buteferbo = heat
+- firalwin = burn
+- binda = coal
+
+## Plants (meanings)
+- noo = flower
+- idik = rose
+- davun = leaf
+- boto = root
+- dothy = seed
+- eto = thorn
+- baldo = grass
+- eno = moss
+- mombo = vine
+- fewan = fruit
+- fenwo = apple
+- mobin = berry
+- endun = herb
+
+## Beasts (meanings)
+- irewambe = wolf
+- hotir = bear
+- podunol = eagle
+- umbino = hawk
+- tawyhirir = owl
+- dotal = snake
+- odin = dragon
+- amby = lion
+- bowa = horse
+- potan = fox
+- thifo = cat
+- wambe = dog
+- eldur = rat
+- hirir = bird
+- thinwe = fish
+- fulba = spider
+- tirbo = bee
+
+## Body (meanings)
+- lira = blood
+- tik = bone
+- maitak = heart
+- nelbo = eye
+- nembo = hand
+- dun = head
+- hurwy = skull
+- deldo = tooth
+- powo = claw
+- evofo = horn
+- thirwil = wing
+- falo = tail
+- bendo = skin
+- alun = hair
+- ponden = voice
+
+## Virtue (meanings)
+- luldur = wise
+- nar = strong
+- buto = proud
+- wuluma = kind
+- mobeba = loyal
+- horor = honest
+- rak = true
+- torwa = calm
+- roly = wild
+- nek = free
+- fildo = noble
+- rolol = gentle
+- heno = clever
+- felbe = faith
+- mithir = hope
+- bewy = honor
+- oven = glory
+- burak = truth
+- mondoty = peace
+- fanda = love
+- elevor = fear
+- atho = anger
+- bubuto = pride
+- dudol = dream
+- mer = soul
+- tawy = spirit
+- mer = mind
+- bombon = will
+
+## War (meanings)
+- humimur = war
+- doro = battle
+- febama = sword
+- iran = blade
+- tura = spear
+- thino = shield
+- orwo = arrow
+- lola = bow
+- lafa = axe
+- tolo = hammer
+- hifa = helmet
+- rarbo = armor
+- olen = king
+- perbak = queen
+- dolwa = lord
+- bulolby = chief
+- wohumimur = warrior
+- woire = hunter
+- ia = soldier
+- bal = guard
+- tolbir = knight
+- wulbak = forge
+- owuk = tower
+- endik = wall
+- olo = gate
+- erbo = castle
+- ano = fort
+- dondo = crown
+- thulda = throne
+
+## Home (meanings)
+- othok = home
+- othok = house
+- avato = village
+- hun = town
+- etok = city
+- fik = road
+- bubal = path
+- thundel = bridge
+- arbin = door
+- pun = mother
+- lan = father
+- danelo = brother
+- nino = sister
+- milo = son
+- lerbo = daughter
+- nok = friend
+- tuk = family
+- ta = child
+- bibok = bread
+
+## Colour (meanings)
+- lumbunwun = red
+- mawe = black
+- pek = white
+- thenwo = green
+- thenwo = blue
+- bava = gray
+- fahado = golden
+- fawembe = bright
+- dado = dark
+- iter = old
+- famonwol = young
+- mek = high
+- wethel = deep
+- ando = long
+- thanwer = swift
+- monon = fast
+- furbalo = cold
+- feol = hot
+- ulwudo = sharp
+- one = hard
+- tharwek = soft
+- hitorba = great
+- nak = small
+- fiter = ancient
+
+## Magic (meanings)
+- nerafan = magic
+- arby = spell
+- fowe = curse
+- midin = death
+- ambuk = life
+- puvo = fate
+- lelbul = luck
+- bomor = god
+- tawy = ghost
+- mawal = witch
+- mawal = wizard
+- mamo = oath
+- falwole = song
+- deldiba = story
+- dofivol = name

@@ -1,0 +1,467 @@
+---
+fcg-generator: Elvish names
+fcg-key: Elvish
+fcg-capitalize: words
+---
+# Elvish names
+
+Starter set for: Elf, High elf, Dark elf, Drow.
+
+```pattern
+{First} {Sky|Colour}{Plants}
+```
+
+Type **@Elvish** for a name, or **@ElvishMeaning** for a name with what it means, like "(stone-helmet)". Both are in the generator window under Custom too.
+
+- First names are new each time, made in the style of the words under "First".
+- Family names join two roots from the meaning lists below. Change the pattern above, or the words, to make this set your own.
+
+Languages designed by Gregory-Jagermeister and generated with Vulgarlang (vulgarlang.com).
+
+## First (learn)
+- adet
+- afire
+- ain
+- aindu
+- ais
+- alilen
+- anto
+- arei
+- arlivei
+- atarda
+- aut
+- dalo
+- dari
+- der
+- det
+- dilta
+- doda
+- dumer
+- duvir
+- eili
+- elin
+- enteil
+- ethat
+- etitan
+- fait
+- fanildu
+- fathel
+- fei
+- fela
+- feti
+- fol
+- fon
+- foth
+- holen
+- hon
+- hortal
+- hulil
+- iei
+- ilumo
+- ina
+- inda
+- isith
+- ital
+- iulirmi
+- kailai
+- kali
+- karvi
+- kas
+- kena
+- keth
+- kisnin
+- kuvur
+- lanith
+- laro
+- larte
+- laslo
+- lasno
+- lathos
+- lavo
+- lavur
+- leii
+- leis
+- lelo
+- lelva
+- lenteth
+- lentot
+- lerde
+- lesa
+- lethi
+- lethin
+- lia
+- life
+- limai
+- lir
+- lirlan
+- loaru
+- lona
+- lonufo
+- lor
+- lordatha
+- losu
+- luhas
+- lundosu
+- luner
+- lur
+- lurath
+- lut
+- luth
+- luthe
+- luthol
+- mafe
+- maithin
+- man
+- mei
+- meifai
+- meil
+- meis
+- met
+- meto
+- mevot
+- mil
+- mit
+- mor
+- munein
+- nade
+- nais
+- nalule
+- natinein
+- nerma
+- nis
+- nito
+- nivelvu
+- nose
+- note
+- odafi
+- ondira
+- orma
+- radurnuth
+- rai
+- ralo
+- rate
+- relul
+- rerdi
+- rero
+- rinton
+- riro
+- rithele
+- rolalde
+- roloth
+- safa
+- sai
+- saluslor
+- sane
+- sathu
+- satofa
+- seile
+- sein
+- seit
+- sele
+- sema
+- servei
+- sete
+- silen
+- sintalu
+- sofa
+- sol
+- somei
+- sonune
+- sosoni
+- sou
+- sove
+- sula
+- surtir
+- taith
+- talo
+- tarna
+- tata
+- telu
+- thair
+- thanailan
+- thanu
+- thas
+- the
+- theda
+- theni
+- therme
+- thesai
+- thesi
+- thomi
+- thot
+- til
+- tilala
+- tirtar
+- tisu
+- tital
+- tithet
+- tor
+- tulol
+- uth
+- vain
+- vale
+- vali
+- vasna
+- vat
+- veirti
+- velo
+- vetaith
+- vethe
+- vifa
+- viro
+- vith
+- vol
+- vola
+- voso
+- vua
+- vuth
+- wei
+- weleva
+- wes
+- wul
+
+## Land (meanings)
+- sala = mountain
+- rolalde = hill
+- theda = valley
+- alil = stone
+- alil = rock
+- vorvon = cliff
+- mos = cave
+- lia = forest
+- anal = wood
+- lia = tree
+- roete = field
+- nath = meadow
+- vardain = island
+- hir = desert
+- rara = swamp
+- inina = earth
+- kil = ground
+- mith = sand
+- thairen = dust
+- rara = mud
+- nit = clay
+- diles = iron
+- tesi = gold
+- vair = silver
+- eio = copper
+- mevot = metal
+- mor = crystal
+- leldelalil = gem
+- ulu = jewel
+
+## Sky (meanings)
+- susi = river
+- vuheth = lake
+- tor = sea
+- tor = ocean
+- nunu = water
+- raro = rain
+- woth = storm
+- luvalu = snow
+- lera = ice
+- odilisa = frost
+- soru = wind
+- ve = cloud
+- molona = sky
+- tofet = sun
+- lithi = moon
+- weme = star
+- nade = dawn
+- tofetsaslein = dusk
+- tilta = night
+- has = day
+- kos = light
+- wir = shadow
+- neno = thunder
+- lele = lightning
+- neth = fog
+- neth = mist
+- musa = wave
+
+## Fire (meanings)
+- lilma = fire
+- lilma = flame
+- re = ash
+- nelde = smoke
+- nena = spark
+- ihon = heat
+- mu = burn
+- lon = coal
+
+## Plants (meanings)
+- dumet = flower
+- veth = rose
+- dardis = leaf
+- lati = root
+- fel = seed
+- relo = thorn
+- thin = grass
+- leinel = moss
+- sailve = vine
+- hal = fruit
+- man = apple
+- sen = berry
+- lailvi = herb
+
+## Beasts (meanings)
+- hilar = wolf
+- i = bear
+- lere = eagle
+- vusal = hawk
+- wol = owl
+- fil = snake
+- ter = dragon
+- heith = lion
+- then = horse
+- liran = fox
+- dula = cat
+- nore = dog
+- surertin = rat
+- this = bird
+- eli = fish
+- nira = spider
+- mar = bee
+
+## Body (meanings)
+- luva = blood
+- kai = bone
+- wit = heart
+- mila = eye
+- ner = hand
+- rur = head
+- leldi = skull
+- mone = tooth
+- ron = claw
+- sime = horn
+- lellaith = wing
+- sune = tail
+- raisso = skin
+- nusli = hair
+- telo = voice
+
+## Virtue (meanings)
+- dalo = wise
+- elath = strong
+- fasei = proud
+- fat = kind
+- et = loyal
+- nelvi = honest
+- nelvi = true
+- alei = calm
+- teisa = wild
+- vola = free
+- vurein = noble
+- alei = gentle
+- mit = clever
+- lufo = faith
+- dellel = hope
+- sei = honor
+- sei = glory
+- inelvi = truth
+- aleinose = peace
+- orain = love
+- nil = fear
+- ise = anger
+- sei = pride
+- nen = dream
+- ninti = soul
+- veir = spirit
+- ninti = mind
+- thais = will
+
+## War (meanings)
+- lael = war
+- ti = battle
+- leno = sword
+- do = blade
+- vili = spear
+- lethet = shield
+- te = arrow
+- di = bow
+- i = axe
+- nelmeth = hammer
+- sos = helmet
+- tas = armor
+- io = king
+- uth = queen
+- wefolo = lord
+- lole = chief
+- solael = warrior
+- sosisu = hunter
+- soei = soldier
+- tedi = guard
+- tare = knight
+- vir = forge
+- larno = tower
+- kos = wall
+- elma = gate
+- til = castle
+- ledi = fort
+- ras = crown
+- wati = throne
+
+## Home (meanings)
+- lalei = home
+- tole = house
+- vafi = village
+- olath = town
+- asu = city
+- erna = road
+- weth = path
+- lelu = bridge
+- tit = door
+- limi = mother
+- feth = father
+- lat = brother
+- omirit = sister
+- dot = son
+- hile = daughter
+- his = friend
+- elou = family
+- nin = child
+- thi = bread
+
+## Colour (meanings)
+- kuvur = red
+- dan = black
+- kuvur = white
+- dan = green
+- dan = blue
+- valo = gray
+- fatesi = golden
+- famu = bright
+- lith = dark
+- ana = old
+- fahema = young
+- tal = high
+- vol = deep
+- moth = long
+- ilda = swift
+- molenda = fast
+- olve = cold
+- hon = hot
+- lethin = sharp
+- tole = hard
+- thale = soft
+- noli = great
+- naina = small
+- vis = ancient
+
+## Magic (meanings)
+- molai = magic
+- ela = spell
+- seldan = curse
+- tan = death
+- odihella = life
+- reth = fate
+- fos = luck
+- kol = god
+- nas = ghost
+- iei = witch
+- sodalo = wizard
+- lunon = oath
+- vuna = song
+- war = story
+- sairden = name
