@@ -35,12 +35,12 @@
   ],
   "bases": [
     {
-      "path": "Wiki/Assets/Maps/cargorog_islands.svg",
+      "path": "Assets/Maps/cargorog_islands.svg",
       "name": "Cargorog Islands"
     }
   ],
   "overlays": [],
-  "activeBase": "Wiki/Assets/Maps/cargorog_islands.svg",
+  "activeBase": "Assets/Maps/cargorog_islands.svg",
   "measurement": {
     "displayUnit": "custom",
     "scales": {

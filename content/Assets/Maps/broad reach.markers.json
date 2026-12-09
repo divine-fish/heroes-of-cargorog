@@ -50,12 +50,12 @@
   ],
   "bases": [
     {
-      "path": "Wiki/Assets/Maps/broad reach.svg",
+      "path": "Assets/Maps/broad reach.svg",
       "name": "Broad Reach"
     }
   ],
   "overlays": [],
-  "activeBase": "Wiki/Assets/Maps/broad reach.svg",
+  "activeBase": "Assets/Maps/broad reach.svg",
   "measurement": {
     "displayUnit": "km",
     "scales": {},
