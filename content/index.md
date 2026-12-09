@@ -10,12 +10,9 @@ This repository contains world information, house rules, and session notes for t
 
 ## Session Notes
 
-```dataview
-LIST
-FROM "Wiki/Session Notes"
-WHERE file.ext = "md"
-SORT file.name DESC
-```
+- [[2026-12-08 Session 02]]
+- [[2026-12-01 Session 01]]
+- [[2026-11-24 Session 00]]
 
 ## Player Characters
 
