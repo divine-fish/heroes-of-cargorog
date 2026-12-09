@@ -26,7 +26,7 @@ export default (() => {
     const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`)
     const path = url.pathname as FullSlug
     const baseDir = fileData.slug === "404" ? path : pathToRoot(fileData.slug!)
-    const iconPath = joinSegments(baseDir, "static/icon.png")
+    const iconPath = joinSegments(baseDir, "Assets/Icons/tribe_dnd.svg")
 
     // The page's public URL, as the sitemap lists it: `folder/` for `folder/index`,
     // no `index` for the home page, encoded.
@@ -109,7 +109,7 @@ export default (() => {
           </>
         )}
 
-        <link rel="icon" href={iconPath} />
+        <link rel="icon" href={iconPath} type="image/svg+xml" />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 

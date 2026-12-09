@@ -31,16 +31,36 @@
       "link": "Twilight Landing",
       "iconKey": "Port",
       "tooltip": ""
+    },
+    {
+      "type": "pin",
+      "id": "marker_3y078h",
+      "x": 0.7787002106549988,
+      "y": 0.8055005006411552,
+      "layer": "default",
+      "link": "Lightcrest",
+      "iconKey": "Location",
+      "tooltip": ""
+    },
+    {
+      "type": "pin",
+      "id": "marker_kiwt8o",
+      "x": 0.8774293049466017,
+      "y": 0.747468895599526,
+      "layer": "default",
+      "link": "Whitepoint",
+      "iconKey": "Location",
+      "tooltip": ""
     }
   ],
   "bases": [
     {
-      "path": "Assets/Maps/cargorog_islands.svg",
+      "path": "Wiki/Assets/Maps/cargorog_islands.svg",
       "name": "Cargorog Islands"
     }
   ],
   "overlays": [],
-  "activeBase": "Assets/Maps/cargorog_islands.svg",
+  "activeBase": "Wiki/Assets/Maps/cargorog_islands.svg",
   "measurement": {
     "displayUnit": "custom",
     "scales": {

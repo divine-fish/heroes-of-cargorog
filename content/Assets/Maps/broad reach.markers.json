@@ -20,9 +20,7 @@
       "layer": "default",
       "link": "",
       "iconKey": "Road",
-      "tooltip": "Orb Way",
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
+      "tooltip": "Orb Way"
     },
     {
       "type": "pin",
@@ -43,19 +41,17 @@
       "layer": "default",
       "link": "",
       "iconKey": "Danger",
-      "tooltip": "Kobold Cave",
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
+      "tooltip": "Kobold Cave"
     }
   ],
   "bases": [
     {
-      "path": "Assets/Maps/broad reach.svg",
+      "path": "Wiki/Assets/Maps/broad reach.svg",
       "name": "Broad Reach"
     }
   ],
   "overlays": [],
-  "activeBase": "Assets/Maps/broad reach.svg",
+  "activeBase": "Wiki/Assets/Maps/broad reach.svg",
   "measurement": {
     "displayUnit": "km",
     "scales": {},

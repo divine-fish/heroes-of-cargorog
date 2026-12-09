@@ -6,7 +6,7 @@ published: 2026-12-09T05:57:09.609Z
 
 Welcome to the Heroes of Cargorog Wiki.
 
-This repository contains world information, house rules, and session notes for the Tribe D\&D Club Westmarches-style collaborative TTRPG campaign across the [[Cargorog Islands]].
+This repository contains world information, house rules, and session notes for the Tribe D&D Club Westmarches-style collaborative TTRPG campaign across the [[Cargorog Islands]].
 
 ## Session Notes
 
@@ -15,7 +15,6 @@ This repository contains world information, house rules, and session notes for t
 - [[2026-11-24 Session 00]]
 
 ## Player Characters
-
 - [[Jeremy]]
 - [[Quinn, the Magiturge]]
 - [[Kuznev]]
