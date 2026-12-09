@@ -1,4 +1,4 @@
-Located on [[Orb Way]], in a temple district of grand shrines and ceremonial processions. It stands adjacent to a library of omens and portents.
+Located on [[Broad Reach#Orb Way|Orb Way]], in a temple district of grand shrines and ceremonial processions. It stands adjacent to a library of omens and portents.
 
 The inn is a two-storey stone-walled building, with several leaded glass windows. A collection of tankards from many lands sits upon a shelf. Accomodations consist of a single large room with wooden cots.
 
