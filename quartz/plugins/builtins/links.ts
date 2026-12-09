@@ -61,6 +61,10 @@ const decodedHref = (href: string) => {
   }
 }
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value)
+}
+
 const EXTERNAL_ICON_PATH =
   "M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"
 
@@ -331,6 +335,28 @@ export const Links: QuartzTransformerPlugin<LinksConfig> = (userOpts) => {
             }
 
             visit(tree, "element", (node: Element) => {
+              const markerData = node.properties?.dataQzTtrpgMapData
+              if (typeof markerData === "string") {
+                const data: unknown = JSON.parse(markerData)
+                if (isRecord(data) && Array.isArray(data.markers)) {
+                  for (const marker of data.markers) {
+                    if (
+                      !isRecord(marker) ||
+                      typeof marker.link !== "string" ||
+                      marker.link.length === 0 ||
+                      marker.link.startsWith("#") ||
+                      isExternalUrl(marker.link)
+                    ) {
+                      continue
+                    }
+                    const dest = resolveLink(marker.link)
+                    marker.resolvedHref = dest
+                    outgoing.add(simplifySlug(canonicalSlug(dest, curSlug)))
+                  }
+                  node.properties.dataQzTtrpgMapData = JSON.stringify(data)
+                }
+              }
+
               if (
                 node.tagName === "a" &&
                 node.properties &&
@@ -470,6 +496,24 @@ export const Links: QuartzTransformerPlugin<LinksConfig> = (userOpts) => {
           }
         },
       ]
+    },
+    externalResources() {
+      return {
+        js: [
+          {
+            loadTime: "beforeDOMReady",
+            contentType: "inline",
+            script: `
+              document.addEventListener("pointerdown", (event) => {
+                const target = event.target
+                if (target instanceof Element && target.closest(".zm-marker-link")) {
+                  event.stopPropagation()
+                }
+              }, true)
+            `,
+          },
+        ],
+      }
     },
   }
   return instance

@@ -474,6 +474,47 @@ describe("links built-in", () => {
     assert.strictEqual(slugOf("index", "current"), "projects/beta/current")
   })
 
+  test("TTRPG marker note links use Quartz resolution and are recorded as outgoing links", () => {
+    const targetSlug = slugifyFilePath("Locations/Target Note.md" as FilePath)
+    const map: Element = {
+      type: "element",
+      tagName: "div",
+      properties: {
+        dataQzTtrpgMapData: JSON.stringify({
+          markers: [
+            { link: "Target Note" },
+            { link: "https://example.com" },
+            { link: "" },
+            { link: "#section" },
+          ],
+        }),
+      },
+      children: [],
+    }
+    const noteLink = a("Target Note")
+    const tree: Root = { type: "root", children: [noteLink, map] }
+    const file = new VFile("")
+    file.data = {
+      slug: "maps/world" as FullSlug,
+      relativePath: "Maps/World.md" as FilePath,
+    }
+    const ctx = {
+      allSlugs: ["maps/world", targetSlug],
+      aliases: {},
+      allFiles: ["Maps/World.md", "Locations/Target Note.md"],
+      permalinks: {},
+    } as unknown as BuildCtx
+    const [factory] = Links().htmlPlugins!(ctx) as [() => (t: Root, f: VFile) => void]
+    factory()(tree, file)
+
+    const resolved = JSON.parse(map.properties.dataQzTtrpgMapData as string)
+    assert.strictEqual(resolved.markers[0].resolvedHref, noteLink.properties.href)
+    assert.strictEqual(resolved.markers[1].resolvedHref, undefined)
+    assert.strictEqual(resolved.markers[2].resolvedHref, undefined)
+    assert.strictEqual(resolved.markers[3].resolvedHref, undefined)
+    assert.deepStrictEqual(file.data.links, [targetSlug])
+  })
+
   describe("aliases", () => {
     // getting-started/upgrading.md has `aliases: [upgrading]`; guide.md has `aliases: [How To]`
     const aliasCtx = (extra: Record<string, unknown> = {}) =>

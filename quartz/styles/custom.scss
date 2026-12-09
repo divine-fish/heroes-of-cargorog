@@ -1,3 +1,8 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Explorer falls back to toggling folders when its collapse icon is hidden.
+.explorer .folder-icon {
+  display: inline-flex;
+}

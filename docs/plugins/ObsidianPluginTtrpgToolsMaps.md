@@ -52,6 +52,8 @@ ZOOMMAP-DATA id=map-1
 
 The map images are copied to the site.
 
+Marker links to notes are resolved with Quartz's normal internal-link resolver, including note-name matching, aliases, and permalinks. External URLs are left unchanged.
+
 Supported: one or more base images (with a switcher), pan and zoom (mouse wheel, drag, double-click, pinch), markers with tooltips and links, layer toggles, per-marker zoom ranges, image overlays, square and hex grids, drawings and text layers. Not supported: editing, the ruler and travel-time tools, viewport frames and the canvas render mode.
 
 ## Configuration
