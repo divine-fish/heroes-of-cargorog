@@ -4,9 +4,9 @@ The Cargorog Islands are a collection of isolated islands ruled over by feuding 
 
 ```zoommap
 imageBases:
-  - path: Assets/Maps/cargorog_islands.svg
+  - path: Wiki/Assets/Maps/cargorog_islands.svg
     name: Cargorog Islands
-markers: Assets/Maps/cargorog_islands.markers.json
+markers: Wiki/Assets/Maps/cargorog_islands.markers.json
 markerLayers:
   - Default
 minZoom: 0.000001
